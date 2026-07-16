@@ -1,0 +1,14 @@
+[package]
+name = "block-letter"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Brandon Weeks <me@brandonweeks.com>"]
+license = "MIT"
+description = "American business letter template with block formatting."
+keywords = ["letter", "business letter", "block style", "gregg"]
+categories = ["office"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
